@@ -1,18 +1,19 @@
 <div align="center">
 
-Hey there, I'm Aashrith Sai 👋
-AI & Machine Learning · Software Development · Computer Vision
+<h1>Aashrith Sai Yamsani 👋</h1>
+
+<h3>AI & Machine Learning · Software Development · Computer Vision</h3>
 
 📍 Limerick, Ireland
 
 <p>
-<a href="https://github.com/ay2415">GitHub</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/aashrith-sai-yamsani/">LinkedIn</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="https://ay2415.github.io/">Portfolio</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="mailto:yaashrithsai@gmail.com">Email</a>
+  <a href="https://github.com/ay2415">GitHub</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/aashrith-sai-yamsani/">LinkedIn</a>
+  &nbsp;•&nbsp;
+  <a href="https://ay2415.github.io/">Portfolio</a>
+  &nbsp;•&nbsp;
+  <a href="mailto:yaashrithsai@gmail.com">Email</a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=ay2415&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
