@@ -24,7 +24,7 @@ AI & Machine Learning · Software Development · Computer Vision
 🏆 GitHub Trophies
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=ay2415&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub Trophies"/>
+<img src="https://gitshine.com/trophy?username=ay2415&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub Trophies"/>
 </a>
 
 </div>
@@ -33,7 +33,9 @@ AI & Machine Learning · Software Development · Computer Vision
 
 📈 GitHub Stats
 
-<img src="https://ghstats.dev/api/card?username=ay2415" alt="Aashrith's GitHub Stats"/>
+<a href="https://gitshine.com/stats/ay2415">
+<img src="https://gitshine.com/card/ay2415" alt="Aashrith's GitHub Stats"/>
+</a>
 
 <br><br>
 
