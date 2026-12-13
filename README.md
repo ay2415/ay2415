@@ -1,40 +1,37 @@
 <div align="center">
 
-# Hey there, I'm Aashrith Sai 👋
-
-### Software · Data · Machine Learning · AI
+Hey there, I'm Aashrith Sai 👋
+AI & Machine Learning · Software Development · Computer Vision
 
 📍 Limerick, Ireland
 
 <p>
-  <a href="https://github.com/ay2415">GitHub</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/aashrith-sai-yamsani/">LinkedIn</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="mailto:yaashrithsai@gmail.com">Email</a>
+<a href="https://github.com/ay2415">GitHub</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/aashrith-sai-yamsani/">LinkedIn</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="https://ay2415.github.io/">Portfolio</a>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+<a href="mailto:yaashrithsai@gmail.com">Email</a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=ay2415&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
----
-
 <div align="center">
 
-### 🏆 GitHub Trophies
+🏆 GitHub Trophies
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=ay2415&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=ay2415&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub Trophies"/>
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-### 📈 GitHub Stats
+📈 GitHub Stats
 
 <img src="https://ghstats.dev/api/card?username=ay2415" alt="Aashrith's GitHub Stats"/>
 
@@ -44,30 +41,29 @@
 
 </div>
 
----
-
 <div align="center">
 
-### 🧩 What I'm into
+🧩 What I'm into
 
-`Software Development` · `Data` · `Machine Learning` · `AI`
+AI & Machine Learning · Software Development · Computer Vision · Generative AI
 
 </div>
 
----
-
 <div align="center">
 
-### 🤝 Find me here
+🤝 Find me here
 
 <a href="https://github.com/ay2415">
-  <img src="https://img.shields.io/badge/GitHub-ay2415-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-ay2415-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/aashrith-sai-yamsani/">
-  <img src="https://img.shields.io/badge/LinkedIn-Aashrith%20Sai-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Aashrith%20Sai-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="https://ay2415.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 <a href="mailto:yaashrithsai@gmail.com">
-  <img src="https://img.shields.io/badge/Email-yaashrithsa%40gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-yaashrithsai%40gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
 </a>
 
 <br><br>
